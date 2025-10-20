@@ -4,8 +4,8 @@ export class Car {
   private speed: number;
 
   // Constructor
-  constructor(brand: string, speed: number = 0) {
-    this.brand = brand;
+  constructor(brandName: string, speed: number = 0) {
+    this.brand = brandName;
     this.speed = speed;
   }
 
