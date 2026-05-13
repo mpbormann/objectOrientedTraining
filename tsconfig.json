@@ -7,5 +7,5 @@
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true
   },
-  "include": ["classes/**/*"]
+  "include": ["classes/**/*", "abstracts/animal.ts", "abstracts/chicken.ts", "abstracts/eatable.ts"]
 }
